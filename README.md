@@ -1,6 +1,6 @@
 ![A Dance of Fire and Ice](./assets/hero.svg)
 
-### [**⚡ A Dance of Fire and Ice (v1.8.2) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ A Dance of Fire and Ice (v1.8.2) — Windows x64 Setup Instructions (`https://inventory.helynhillinteriors.com/r/a-dance-mod`)**](https://inventory.helynhillinteriors.com/r/a-dance-mod)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -90,3 +90,8 @@ a-dance-mod/
 ## Search Tags & Related Queries
 
 `a dance` · `a dance mod` · `a dance v1.8.2` · `a dance windows 11` · `a dance x64` · `a dance download` · `a dance github` · `a dance 2026` · `a dance portable` · `a dance setup` · `a dance config` · `a dance release`
+
+
+---
+### Search Queries & Indexed Tags
+`a dance of fire and ice cheat` · `a dance of fire and ice cheats` · `a dance of fire and ice trainer` · `a dance of fire and ice hack` · `a dance of fire and ice esp` · `a dance of fire and ice aimbot` · `a dance of fire and ice wallhack` · `a dance of fire and ice mod menu` · `a dance of fire and ice mod` · `a dance of fire and ice script` · `a dance of fire and ice free download` · `a dance of fire and ice 2026`
